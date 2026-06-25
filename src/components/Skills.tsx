@@ -2,9 +2,10 @@
 
 import { motion } from "framer-motion";
 import {
+  Code2,
   Layout,
-  Smartphone,
   Server,
+  Sparkles,
   Database,
   Wrench,
   Star,
@@ -19,41 +20,47 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    id: "frontend",
-    title: "Frontend",
-    icon: Layout,
-    skills: ["React", "Next.js", "JavaScript", "TypeScript", "Tailwind CSS", "HTML/CSS"],
+    id: "languages",
+    title: "Languages",
+    icon: Code2,
+    skills: ["JavaScript", "TypeScript", "Python", "Go", "Java", "SQL"],
   },
   {
-    id: "mobile",
-    title: "Mobile",
-    icon: Smartphone,
-    skills: ["React Native", "Expo", "Mobile UI/UX", "App Store Deployment"],
+    id: "frontend",
+    title: "Frontend & Mobile",
+    icon: Layout,
+    skills: ["React", "Next.js", "React Native", "Redux", "Tailwind CSS"],
   },
   {
     id: "backend",
     title: "Backend",
     icon: Server,
-    skills: ["Node.js", "Go", "PHP", "Java", "REST APIs", "Express.js"],
+    skills: ["Node.js", "Express", "Go", "PHP", "REST APIs", "WebSockets"],
+  },
+  {
+    id: "ai",
+    title: "AI & LLM",
+    icon: Sparkles,
+    skills: ["LLMs", "AI Agents", "Agentic Tool-Calling", "MCP", "Realtime Multimodal", "OpenAI Realtime"],
   },
   {
     id: "databases",
     title: "Databases",
     icon: Database,
-    skills: ["MySQL", "Redis", "MongoDB"],
+    skills: ["MySQL", "Redis", "Elasticsearch"],
   },
   {
     id: "tools",
-    title: "Tools & Others",
+    title: "Tools & Infra",
     icon: Wrench,
-    skills: ["Git", "Linux", "VS Code", "Postman"],
+    skills: ["Git", "Docker", "AWS", "Linux", "Grafana", "Swagger", "Postman"],
   },
 ];
 
 const bestAt = [
-  "Building robust Full Stack systems and APIs that scale",
-  "Debugging complex data issues and optimizing SQL queries",
-  "Creating polished React Native mobile experiences",
+  "Applying practical AI — LLMs, agents, and realtime multimodal — to real product problems",
+  "Owning revenue-critical backend systems: monetization, payments, and renewals",
+  "Optimizing performance and SQL queries to cut cost and CPU at scale",
 ];
 
 export function Skills() {

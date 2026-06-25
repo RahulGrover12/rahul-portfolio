@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Twitter, Mail, Heart } from "lucide-react";
+import { Github, Linkedin, Twitter, Mail, Heart, Code2 } from "lucide-react";
 
 const socialLinks = [
   {
@@ -16,8 +16,13 @@ const socialLinks = [
   },
   {
     icon: Twitter,
-    href: "https://x.com/genwinHQ",
+    href: "https://x.com/rahulgrows",
     label: "X (Twitter)",
+  },
+  {
+    icon: Code2,
+    href: "https://leetcode.com/RahulGrover12/",
+    label: "LeetCode",
   },
   {
     icon: Mail,

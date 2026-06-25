@@ -36,6 +36,138 @@ interface Project {
 
 const projects: Project[] = [
   {
+    id: "ai-car-inspection-copilot",
+    title: "AI Car Inspection Copilot",
+    description:
+      "A realtime, multimodal AI inspection copilot built end-to-end for Cars24's Token'26 AI Hackathon — FastAPI backend with WebSocket streaming and agentic tool-calling.",
+    category: ["backend", "web", "mobile"],
+    tags: ["Python", "FastAPI", "OpenAI Realtime", "WebSockets", "AWS", "React Native"],
+    githubUrl: "https://github.com/RahulGrover12/ai-car-inspection-copilot",
+    caseStudy: {
+      overview:
+        "Selected as 1 of 50 builders from 4,000+ applicants for Cars24's Token'26 AI Hackathon (sponsored by AWS, OpenAI, ElevenLabs). Built a production-grade realtime AI inspection copilot end-to-end from scratch.",
+      challenge:
+        "Delivering a realtime, multimodal inspection experience with strict anti-fraud guarantees — validating identity, blocking plate mismatches, and gating evidence before it's accepted.",
+      solution:
+        "Architected a FastAPI backend with WebSocket streaming, a JSONB data model on RDS Postgres, and S3 media storage. Integrated multimodal LLMs via agentic tool-calling (8 functions) and an MCP tool registry exposing backend ops over JSON-RPC, with a two-stage VLM→SLM evidence gate. Deployed on AWS with Docker.",
+      techStack: [
+        "Python",
+        "FastAPI",
+        "OpenAI Realtime",
+        "WebSockets",
+        "RDS Postgres",
+        "AWS S3",
+        "React Native",
+        "TypeScript",
+        "MCP",
+        "Docker",
+      ],
+      highlights: [
+        "Realtime WebSocket streaming backend built from scratch",
+        "Agentic tool-calling across 8 functions + MCP tool registry over JSON-RPC",
+        "Two-stage VLM→SLM evidence gate with anti-fraud checks",
+        "Identity cross-validation and plate-mismatch blocking",
+        "Deployed on AWS with Docker",
+      ],
+    },
+  },
+  {
+    id: "vera-ai-challenge",
+    title: "Vera AI Challenge — LLM Evaluation System",
+    description:
+      "An LLM-powered evaluation system with automated judge bots and scoring workflows, supporting a hiring funnel of 27,780 visits and 1,194 submissions at magicpin.",
+    category: ["backend", "web"],
+    tags: ["LLM", "Python", "Node.js", "AI Agents", "Scoring Workflows"],
+    isPrivate: true,
+    caseStudy: {
+      overview:
+        "Designed and deployed an LLM-powered evaluation system for magicpin's Vera AI Challenge, automating candidate scoring at scale.",
+      challenge:
+        "Evaluating a high-volume hiring funnel (27,780 visits, 5,146 downloads, 1,194 submissions) consistently and fairly without manual review bottlenecks.",
+      solution:
+        "Built automated judge bots and scoring workflows powered by LLMs, standardizing evaluation criteria and producing reliable, repeatable scores across all submissions.",
+      techStack: ["LLMs", "Python", "Node.js", "Prompt Engineering", "MySQL"],
+      highlights: [
+        "Automated judge bots for consistent scoring",
+        "Handled a funnel of 27,780 visits and 1,194 submissions",
+        "Repeatable, criteria-driven LLM evaluation",
+        "Reduced manual review overhead",
+      ],
+    },
+  },
+  {
+    id: "auto-renewal-system",
+    title: "Auto-Renewal System",
+    description:
+      "Revenue-critical auto-renewal system overhaul that drove a 70–80% increase in successful renewals — earned the company MVP award (Nov 2025).",
+    category: ["backend"],
+    tags: ["Node.js", "Go", "PHP", "MySQL", "Redis"],
+    isPrivate: true,
+    caseStudy: {
+      overview:
+        "Owned and fixed critical issues in magicpin's auto-renewal system, directly improving recurring cash collection.",
+      challenge:
+        "Failed and inconsistent renewals were leaking recurring revenue and forcing heavy manual follow-ups.",
+      solution:
+        "Diagnosed and fixed the renewal pipeline, eliminating inconsistent state transitions and improving reliability — driving a 70–80% increase in successful renewals while reducing manual follow-ups.",
+      techStack: ["Node.js", "Go", "PHP", "MySQL", "Redis"],
+      highlights: [
+        "70–80% increase in successful renewals",
+        "Improved recurring cash collection",
+        "Eliminated inconsistent state transitions",
+        "Earned the company MVP award (Nov 2025)",
+      ],
+    },
+  },
+  {
+    id: "maker-checker-dashboard",
+    title: "Maker-Checker Approval Dashboard",
+    description:
+      "A mobile-first maker-checker approval dashboard for MFP, Save, Loan, and Refunds — processed 40,000+ MIDs in MFP mode with full traceability.",
+    category: ["mobile", "web", "backend"],
+    tags: ["React Native", "Node.js", "MySQL", "REST APIs"],
+    isPrivate: true,
+    caseStudy: {
+      overview:
+        "Built a maker-checker approval dashboard enabling mobile-based approval workflows across multiple financial operations at magicpin.",
+      challenge:
+        "High-volume approval operations needed strong control and traceability without slowing teams down.",
+      solution:
+        "Delivered mobile-first workflows for MFP, Save, Loan, and Refunds with a maker-checker control model, processing 40,000+ MIDs in MFP mode while improving control and auditability.",
+      techStack: ["React Native", "Node.js", "MySQL", "REST APIs"],
+      highlights: [
+        "Mobile-based maker-checker approval flows",
+        "Covers MFP, Save, Loan, and Refunds",
+        "Processed 40,000+ MIDs in MFP mode",
+        "Improved control and traceability",
+      ],
+    },
+  },
+  {
+    id: "bd-field-ops",
+    title: "BD Field-Ops & Incentive Systems",
+    description:
+      "Mobile-first field-operations systems — 24x7 real-time BD location tracking, notifications, and incentive dashboards — reducing field-claim fraud risk.",
+    category: ["mobile", "backend"],
+    tags: ["React Native", "Node.js", "Go", "Realtime", "Elasticsearch"],
+    isPrivate: true,
+    caseStudy: {
+      overview:
+        "Engineered mobile-first field-operations systems for magicpin's business-development teams.",
+      challenge:
+        "Field claims and execution authenticity were hard to verify, creating fraud risk and limited visibility across teams.",
+      solution:
+        "Built 24x7 real-time BD location tracking, notifications, and incentive dashboards across Node.js and Go services with Redis, Elasticsearch, and Grafana — reducing fraud risk and improving productivity and visibility.",
+      techStack: ["React Native", "Node.js", "Go", "Redis", "Elasticsearch", "Grafana"],
+      highlights: [
+        "24x7 real-time BD location tracking",
+        "Notifications and incentive dashboards",
+        "Reduced field-claim fraud risk",
+        "Improved execution authenticity and visibility",
+      ],
+    },
+  },
+  {
     id: "discord-clone",
     title: "Discord Clone",
     description:
@@ -163,31 +295,6 @@ const projects: Project[] = [
       ],
     },
   },
-  {
-    id: "crm-customization",
-    title: "CRM Customization Work",
-    description:
-      "Custom SuiteCRM modules, workflows, and integrations tailored to specific business processes and requirements.",
-    category: ["backend"],
-    tags: ["SuiteCRM", "PHP", "MySQL", "REST APIs", "JavaScript"],
-    isPrivate: true,
-    caseStudy: {
-      overview:
-        "Extensive CRM customization work including custom modules, workflow automation, and third-party integrations for enterprise clients.",
-      challenge:
-        "Adapting a generic CRM platform to specific business workflows while maintaining upgrade compatibility and system performance.",
-      solution:
-        "Developed custom modules following SuiteCRM best practices, created reusable components, and implemented thorough testing procedures.",
-      techStack: ["SuiteCRM", "PHP", "MySQL", "JavaScript", "REST APIs", "LDAP"],
-      highlights: [
-        "Custom modules for industry-specific workflows",
-        "Automated lead scoring and assignment",
-        "Integration with external data sources",
-        "Custom reporting dashboards",
-        "Performance optimization for large datasets",
-      ],
-    },
-  },
 ];
 
 const filterOptions: { label: string; value: ProjectCategory }[] = [
@@ -232,7 +339,7 @@ export function Projects() {
           </h2>
           <p className="text-muted max-w-2xl mx-auto">
             A selection of projects showcasing my experience with full-stack development,
-            backend systems, and enterprise solutions.
+            backend systems, and applied AI.
           </p>
         </motion.div>
 

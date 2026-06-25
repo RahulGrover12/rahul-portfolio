@@ -1,28 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Server, Smartphone, Cog, Database } from "lucide-react";
+import { Rocket, Award, Trophy, TrendingDown } from "lucide-react";
 
 const stats = [
   {
-    icon: Server,
-    title: "Production Experience",
-    description: "Built & maintained production systems at scale",
+    icon: Rocket,
+    title: "1+ Year as SDE",
+    description: "Shipping revenue-critical features at scale @ magicpin",
   },
   {
-    icon: Database,
-    title: "Systems & APIs",
-    description: "API integrations & backend automation",
+    icon: Award,
+    title: "MVP Award",
+    description: "magicpin, Nov 2025 — for the Auto-Renewal System",
   },
   {
-    icon: Smartphone,
-    title: "Mobile (React Native)",
-    description: "Cross-platform mobile app development",
+    icon: Trophy,
+    title: "Top 50 of 4,000+",
+    description: "Selected for Cars24's Token'26 AI Hackathon",
   },
   {
-    icon: Cog,
-    title: "Automation/CRM",
-    description: "SuiteCRM customization & workflow automation",
+    icon: TrendingDown,
+    title: "~₹1.5L/mo Saved",
+    description: "CRM query optimization cutting CPU from 70–80% to <30%",
   },
 ];
 

@@ -22,11 +22,11 @@ const socialLinks = [
 ];
 
 const badges = [
-  "Frontend Development",
-  "Backend Development",
-  "Mobile Development",
-  "Automation & API Integration",
-  "CRM (SuiteCRM)",
+  "Backend Systems",
+  "LLMs & AI Agents",
+  "Realtime Multimodal",
+  "React Native",
+  "API Integration",
 ];
 
 export function Hero() {
@@ -88,7 +88,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-xl sm:text-2xl lg:text-3xl text-muted font-medium mb-6"
           >
-            Full-Stack Developer | Building Systems That Scale
+            Full-Stack Developer · Applied AI · Systems That Scale
           </motion.h2>
 
           {/* Bio */}
@@ -98,8 +98,9 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-muted max-w-2xl mx-auto text-lg mb-8 leading-relaxed"
           >
-            Building robust Full Stack systems, seamless API integrations, and polished mobile
-            experiences. Passionate about clean code, performance, and reliability.
+            I turn messy business workflows into clean, reliable systems — and apply practical
+            AI (LLMs, agents, realtime multimodal) to real product problems. 1+ year shipping
+            revenue-critical features at scale across Node.js, Python, and Go.
           </motion.p>
 
           {/* Badges */}
@@ -135,7 +136,7 @@ export function Hero() {
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
             >
-              Let's Talk
+              Let&apos;s Talk
             </motion.button>
             <motion.button
               onClick={() => handleScroll("#projects")}
