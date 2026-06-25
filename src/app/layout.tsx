@@ -15,18 +15,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rahul Grover | Full-Stack Developer",
+  title: "Rahul Grover | Full-Stack Developer & Applied AI",
   description:
-    "Rahul Grover is a full-stack developer specializing in APIs, CRM systems, and React Native mobile apps. Based in Gurugram, India.",
+    "Rahul Grover turns messy business workflows into clean, reliable systems and applies practical AI (LLMs, agents, realtime multimodal) to real product problems. SDE at magicpin, based in Gurugram, India.",
   keywords: [
     "Full-Stack Developer",
-    "React Native",
+    "Applied AI",
+    "LLM",
+    "AI Agents",
+    "MCP",
     "Node.js",
     "Go",
-    "PHP",
-    "APIs",
-    "CRM",
-    "SuiteCRM",
+    "Python",
+    "React Native",
     "Backend Developer",
     "Gurugram",
   ],
@@ -36,17 +37,17 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://rahulgrover.vercel.app",
-    title: "Rahul Grover | Full-Stack Developer",
+    title: "Rahul Grover | Full-Stack Developer & Applied AI",
     description:
-      "Full-stack developer specializing in APIs, CRM systems, and React Native mobile apps.",
+      "Full-stack developer building revenue-critical systems and applying practical AI (LLMs, agents, realtime multimodal) to real products.",
     siteName: "Rahul Grover Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rahul Grover | Full-Stack Developer",
+    title: "Rahul Grover | Full-Stack Developer & Applied AI",
     description:
-      "Full-stack developer specializing in APIs, CRM systems, and React Native mobile apps.",
-    creator: "@genwinHQ",
+      "Full-stack developer building revenue-critical systems and applying practical AI to real products.",
+    creator: "@rahulgrows",
   },
   robots: {
     index: true,

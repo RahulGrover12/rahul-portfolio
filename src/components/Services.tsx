@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Server, Smartphone, Users, Database } from "lucide-react";
+import { Server, Smartphone, Sparkles, Database } from "lucide-react";
 
 const services = [
   {
@@ -18,6 +18,19 @@ const services = [
     ],
   },
   {
+    icon: Sparkles,
+    title: "AI & LLM Integration",
+    description:
+      "Bringing practical AI into real products — agents, tool-calling, and realtime multimodal experiences.",
+    features: [
+      "LLM-powered features & agents",
+      "Agentic tool-calling & MCP tool registries",
+      "Realtime multimodal (voice/vision) pipelines",
+      "LLM evaluation & scoring workflows",
+      "Anti-fraud & evidence-gating checks",
+    ],
+  },
+  {
     icon: Smartphone,
     title: "React Native Development",
     description:
@@ -28,19 +41,6 @@ const services = [
       "State management (Redux, Context)",
       "Push notifications & deep linking",
       "App Store & Play Store deployment",
-    ],
-  },
-  {
-    icon: Users,
-    title: "CRM Customization",
-    description:
-      "Tailoring SuiteCRM and SugarCRM to fit your business workflows and requirements.",
-    features: [
-      "SuiteCRM/SugarCRM customization",
-      "Custom module development",
-      "Workflow automation",
-      "Third-party integrations",
-      "Data migration & cleanup",
     ],
   },
   {
@@ -74,7 +74,7 @@ export function Services() {
             What I <span className="gradient-text">Do</span>
           </h2>
           <p className="text-muted max-w-2xl mx-auto">
-            Specialized in backend systems, mobile development, and enterprise CRM solutions.
+            Specialized in backend systems, applied AI, and mobile development.
             Here&apos;s how I can help bring your ideas to life.
           </p>
         </motion.div>
