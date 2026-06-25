@@ -78,6 +78,7 @@ const projects: Project[] = [
       "An LLM-powered evaluation system with automated judge bots and scoring workflows, supporting a hiring funnel of 27,780 visits and 1,194 submissions at magicpin.",
     category: ["backend", "web"],
     tags: ["LLM", "Python", "Node.js", "AI Agents", "Scoring Workflows"],
+    liveUrl: "https://magicpin.com/vera/ai-challenge",
     isPrivate: true,
     caseStudy: {
       overview:
